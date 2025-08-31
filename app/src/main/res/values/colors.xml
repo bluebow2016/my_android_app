@@ -1,0 +1,8 @@
+<resources>
+    <color name="brown_dark">#352616</color>
+    <color name="brown_medium">#60492C</color>
+    <color name="brown_light">#A88F6C</color>
+    <color name="gold_accent">#FFB300</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bottom_nav_bg">#60492C</color>
+</resources>

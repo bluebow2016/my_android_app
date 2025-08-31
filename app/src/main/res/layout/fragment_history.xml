@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/brown_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@android:drawable/ic_menu_recent_history"
+            android:tint="@color/gold_accent"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="History"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/gold_accent"
+            android:gravity="center"
+            android:paddingTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your previous tips and results will be shown here! This page will soon display your betting history and stats."
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:paddingTop="16dp"
+            android:gravity="center"/>
+    </LinearLayout>
+</ScrollView>

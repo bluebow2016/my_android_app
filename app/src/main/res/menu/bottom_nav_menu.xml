@@ -1,0 +1,22 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_football"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Football Tips" />
+    <item
+        android:id="@+id/nav_basketball"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Basketball Tips" />
+    <item
+        android:id="@+id/nav_premium_vip"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Premium VIP" />
+    <item
+        android:id="@+id/nav_premium_free"
+        android:icon="@android:drawable/ic_menu_week"
+        android:title="Premium Free" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="History" />
+</menu>

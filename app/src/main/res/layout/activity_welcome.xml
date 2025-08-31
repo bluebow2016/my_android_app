@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="32dp"
+            android:text="Winning Team"
+            android:textColor="#2C3E50"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <!-- Free Tips -->
+        <Button
+            android:id="@+id/btnFreeTips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Free Tips"
+            android:backgroundTint="#4E342E"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Premium Tips -->
+        <Button
+            android:id="@+id/btnPremiumTips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Premium Tips"
+            android:backgroundTint="#6D4C41"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+
+        <!-- Freemium Top Tips -->
+        <Button
+            android:id="@+id/btnFreemiumTopTips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Freemium Top Tips (with Ad)"
+            android:backgroundTint="#BCAAA4"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Row for About + Contact -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnAboutUs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="About Us"
+                android:backgroundTint="#3E2723"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnContact"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Contact / Support"
+                android:backgroundTint="#5D4037"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
